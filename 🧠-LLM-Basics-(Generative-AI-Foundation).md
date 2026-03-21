@@ -1,7 +1,3 @@
-# 🧠 LLM Basics (Generative AI Foundation)
-
----
-
 ## 1. What is an LLM?
 
 - LLM (Large Language Model) generates text by **predicting the next token**
