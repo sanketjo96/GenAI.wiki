@@ -1,3 +1,7 @@
+# 🧠 LLM Basics (Generative AI Foundation)
+
+---
+
 ## 1. What is an LLM?
 
 - LLM (Large Language Model) generates text by **predicting the next token**
@@ -6,7 +10,19 @@
 
 ---
 
-## 2. Tokens
+## 🧩 2. Core Components of an LLM
+
+An LLM is made up of the following main components:
+
+1. Tokenizer  
+2. Embedding Layer  
+3. Weights (Learned Parameters)  
+4. Transformer (Core Engine)  
+5. Output Layer (Probability Generator)  
+
+---
+
+## 🔤 3. Tokens & Tokenizer
 
 - Text is split into **tokens** (not always full words)
 - Each token is assigned a **token ID**
@@ -14,9 +30,12 @@
 Example:
 "I love AI" → ["I", " love", " AI"]
 
+Role:
+- Converts raw text → model-readable format
+
 ---
 
-## 3. Embeddings (Vectors)
+## 🧮 4. Embeddings (Vectors)
 
 - Each token ID maps to a **vector (list of numbers)**
 - Embedding represents:
@@ -26,37 +45,53 @@ Example:
 Key Idea:
 - Similar meaning → vectors are close
 
+Role:
+- Converts tokens → numerical meaning (initial/static meaning)
+
 ---
 
-## 4. Transformer (Core Engine)
+## 🧠 5. Weights (Learned Parameters)
 
-- Transformer processes embeddings to understand **context**
-- Uses attention mechanism:
+- Weights are **learned numbers inside the model**
+- Learned during training
+- Stored as matrices
+
+They capture:
+- patterns
+- relationships
+- language structure
+
+Role:
+- Define **how embeddings should be transformed**
+- Enable the model to understand relationships between tokens
+
+---
+
+## ⚙️ 6. Transformer (Core Engine)
+
+- Takes embedding vectors as input
+- Uses **learned weights** to process them
+- Applies attention mechanism:
   - words look at other words
   - decide importance
 
-Output:
-- Converts embeddings → **context-aware vectors**
+🔴 Important:
+- Transformer **applies weights to embeddings**
+- It **updates embeddings into context-aware vectors**
 
----
-
-## 5. Weights
-
-- Weights are **learned parameters inside the model**
-- They store:
-  - patterns
-  - relationships
-  - language structure
+Example:
+- "capital" → becomes "capital of India" (after processing)
 
 Role:
-- Decide how tokens interact
-- Help build context
+- Builds relationships between tokens
+- Converts static meaning → **contextual meaning**
 
 ---
 
-## 6. Probability
+## 🎯 7. Output Layer & Probability
 
-- Model predicts probability of next token
+- Final context-aware vector is converted into **scores for all tokens**
+- Scores are converted into **probabilities (softmax)**
 
 Example:
 "capital of India"
@@ -67,16 +102,19 @@ Key Points:
 - Not stored
 - Computed at runtime
 
+Role:
+- Selects most likely next token
+
 ---
 
-## 7. Training (High-Level Flow)
+## 🔁 8. Training (High-Level Flow)
 
 Text Data
 → Tokenization
 → Token IDs
 → Embeddings
-→ Transformer Processing
-→ Predict Next Token
+→ Transformer (apply weights → update embeddings)
+→ Generate Prediction (Probability)
 → Compare with Correct Token
 → Calculate Error (Loss)
 → Update Weights + Embeddings
@@ -87,13 +125,13 @@ Goal:
 
 ---
 
-## 8. Inference (User Query Flow)
+## 🚀 9. Inference (User Query Flow)
 
 User Input
 → Tokenization
 → Token IDs
 → Embeddings
-→ Transformer
+→ Transformer (apply weights → context-aware vectors)
 → Probability Calculation
 → Generate Next Token
 → Repeat until response complete
@@ -102,13 +140,14 @@ User Input
 
 ## 🧠 Final Mental Model
 
-Embedding   → Meaning  
-Transformer → Context  
+Tokenizer   → Break text  
+Embedding   → Initial meaning  
 Weights     → Learned behavior  
+Transformer → Apply weights → Context  
 Probability → Decision  
 
 ---
 
 ## 🎯 One-Line Summary
 
-LLM converts text into vectors, uses transformer + learned weights to understand context, and generates output by predicting the most probable next token.
+LLM converts text into embeddings, uses learned weights inside the transformer to transform them into context-aware representations, and generates output by predicting the most probable next token.
