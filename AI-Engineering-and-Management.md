@@ -1,10 +1,3 @@
-# AI TECHNICAL FOUNDATIONS (FINAL – WITH PURPOSE)
-
-## 🎯 Overall Purpose  
-To transition from an implementation-focused engineer to a **product-driven AI professional** who can design and guide AI systems end-to-end.
-
----
-
 ## 1️⃣ LLM fundamentals and capabilities  
 Understand what LLMs can and cannot do so you make correct product and technical decisions  
 
