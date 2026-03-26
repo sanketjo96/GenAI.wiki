@@ -1,92 +1,41 @@
-## 1️⃣ LLM fundamentals and capabilities  
-Understand what LLMs can and cannot do so you make correct product and technical decisions  
+1. **LLM fundamentals**  
+   Understand capabilities & limits to make correct product and technical decisions  
 
----
+2. **Prompt engineering** (system prompts, structured outputs)  
+   Control LLM behavior reliably for consistent outputs  
 
-## 2️⃣ Prompt engineering  
-- system prompts  
-- structured outputs  
-Control LLM behavior reliably, which is critical for building usable AI features  
+3. **LLM API integration** (OpenAI, Anthropic)  
+   Connect applications to production-ready AI models  
 
----
+4. **RAG systems** (embeddings, vector DB)  
+   Inject custom knowledge for domain-specific accuracy  
 
-## 3️⃣ API integration with LLM providers  
-- OpenAI, Anthropic, etc.  
-Enable real-world application development by connecting your product to powerful AI models  
+5. **Chat with PDFs (RAG use case)**  
+   Apply RAG to real-world unstructured data problems  
 
----
+6. **Scaling RAG** (async queues, background workers)  
+   Handle large data and real-user load efficiently  
 
-## 4️⃣ RAG (Retrieval Augmented Generation)  
-- embeddings  
-- vector databases  
-Add custom knowledge to LLMs so they can answer domain-specific questions accurately  
+7. **Tool calling workflows**  
+   Enable AI to perform actions beyond text responses  
 
----
+8. **MCP & tool ecosystem**  
+   Standardize tool access and external context integration  
 
-## 5️⃣ Building chat with PDFs using RAG  
-Learn a real-world use case that demonstrates how AI can unlock value from unstructured data  
+9. **AI agents** (tool usage, task execution, decision flows)  
+   Build multi-step, goal-driven AI systems  
 
----
+10. **Multi-modal agents** (text, image, audio)  
+    Handle richer real-world inputs  
 
-## 6️⃣ Scaling RAG systems  
-- async queues  
-- background workers  
-Ensure your AI system works reliably with large data and real users at scale  
+11. **Agent workflows (LangGraph)**  
+    Design structured, stateful multi-step AI processes  
 
----
+12. **Local LLM deployment**  
+    Run models locally for privacy, cost, and control  
 
-## 7️⃣ Tool calling / action-based AI workflows  
-Allow AI to perform actions (APIs, DB queries), making it useful beyond just answering questions  
+13. **Hugging Face ecosystem**  
+    Leverage open-source models and tooling  
 
----
-
-## 8️⃣ MCP (Model Context Protocol) and tool ecosystem  
-- standardized tool interfaces  
-- external context integration  
-Understand how AI systems securely and consistently connect to tools, data sources, and environments  
-
----
-
-## 9️⃣ AI agents  
-- tool usage  
-- task execution  
-- decision flows  
-Build systems that can autonomously complete multi-step tasks instead of single responses  
-
----
-
-## 🔟 Multi-modal agents  
-- text + image + audio inputs  
-- cross-modal reasoning  
-Expand AI capabilities to handle richer, real-world inputs beyond just text  
-
----
-
-## 1️⃣1️⃣ Building agentic workflows using LangGraph  
-Design structured multi-step AI workflows for complex problem-solving and automation  
-
----
-
-## 1️⃣2️⃣ Local LLM deployment  
-- running models locally  
-- self-hosted inference  
-Understand privacy, cost, and control trade-offs when not relying on external APIs  
-
----
-
-## 1️⃣3️⃣ Running LLMs via Hugging Face ecosystem  
-Access open-source models and tooling to experiment and build beyond closed APIs  
-
----
-
-## 1️⃣4️⃣ Understanding AI limitations  
-- hallucination  
-- latency  
-- cost  
-Make realistic product decisions and avoid building unreliable or expensive AI features  
-
----
-
-## ⭐ Final Insight  
-
-Each of these topics helps you move from **"using AI" → "designing AI systems for real products."**
+14. **AI limitations** (hallucination, latency, cost)  
+    Make realistic and reliable product decisions  
