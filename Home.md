@@ -5,25 +5,22 @@
    Control LLM behavior reliably for consistent outputs  
 
 3. **LLM API integration** (OpenAI, Anthropic)  
-   Connect applications to production-ready AI models  
+   Connect applications to production-ready AI models 
 
-4. **RAG systems** (embeddings, vector DB)  
+4. **AI agents** (tool usage, task execution, decision flows)  
+   Build multi-step, goal-driven AI systems   
+
+5. **RAG systems** (embeddings, vector DB)  
    Inject custom knowledge for domain-specific accuracy  
 
-5. **Chat with PDFs (RAG use case)**  
+6. **Chat with PDFs (RAG use case)**  
    Apply RAG to real-world unstructured data problems  
 
 6. **Scaling RAG** (async queues, background workers)  
    Handle large data and real-user load efficiently  
 
-7. **Tool calling workflows**  
-   Enable AI to perform actions beyond text responses  
-
 8. **MCP & tool ecosystem**  
    Standardize tool access and external context integration  
-
-9. **AI agents** (tool usage, task execution, decision flows)  
-   Build multi-step, goal-driven AI systems  
 
 10. **Multi-modal agents** (text, image, audio)  
     Handle richer real-world inputs  
